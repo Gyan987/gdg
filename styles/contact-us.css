@@ -439,3 +439,77 @@ button {
     font-weight: 400;
     color: #64748B;
 }
+
+@media (max-width: 768px) {
+
+    .topnavbar {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .nav-container2 {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .nav-button {
+        width: 40%;
+        text-align: center;
+    }
+
+    .main-hero {
+        align-items: center;
+        text-align: center;
+    }
+
+    .main-hero2 {
+        width: 100%;
+        letter-spacing: 0;
+    }
+
+    .main-hero3 {
+        width: 100%;
+        padding-top: 0;
+    }
+
+    .main-abs {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .abs-forms {
+        width: 90%;
+        padding: 24px;
+        align-items: center;
+    }
+
+    .abs-forms1 {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .abs-forms2 {
+        width: 100%;
+    }
+
+    .abs-forms3 {
+        width: 100%;
+    }
+
+    button {
+        width: 50%;
+    }
+
+    .footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer2 {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+}

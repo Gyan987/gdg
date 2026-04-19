@@ -1,0 +1,42 @@
+/* Responsive overrides to make fonts, boxes and images scale on mobile */
+img, .main-container1-2 > img, .container3-2-subtopic1-1 > img, .container3-2-subtopic2-1 > img, .container2-2-icon img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.container1-1-subtopic2, .container1-1-subtopic2 > p {
+    font-size: clamp(28px, 8vw, 96px);
+    line-height: 1.1;
+}
+
+@media (max-width: 1024px) {
+    .main-container1 { padding: 60px 24px; gap: 36px; }
+    .main-container1-2 > img { max-width: 480px; height: auto; }
+    .main-container2 { margin: 64px 24px; }
+    .main-container4-1 { padding: 48px; }
+}
+
+@media (max-width: 768px) {
+    .topnavbar { padding: 16px; }
+    .nav-container2 { gap: 16px; }
+    .main-container1 { flex-direction: column; padding: 40px 16px; gap: 24px; }
+    .main-container1-1, .main-container1-2 { width: 100%; }
+    .container1-1-subtopic3 { width: 100%; }
+    .main-container2-2 { flex-direction: column; gap: 16px; }
+    .main-container3-2 { flex-direction: column; gap: 24px; }
+    .main-container4-1-heading { font-size: clamp(28px, 6vw, 48px); width: auto; height: auto; }
+    .main-container4-1-description { width: 100%; padding: 8px; }
+    .footer { flex-direction: column; gap: 16px; }
+}
+
+@media (max-width: 480px) {
+    html { font-size: 14px; }
+    .nav-container2 { display: none; }
+    .nav-button { padding: 10px 14px; font-size: 14px; }
+    .container1-1-subtopic2 { font-size: clamp(22px, 10vw, 40px); }
+    .container1-1-button1, .container1-1-button2 { padding: 12px 16px; font-size: 14px; }
+    .main-container2-2-column1-1, .main-container2-2-column1-2, .main-container2-2-column2-1, .main-container2-2-column2-2, .main-container2-2-column3 { padding: 20px; }
+    .container2-2-icon { width: 20px; }
+    .main { padding: 0; }
+}
